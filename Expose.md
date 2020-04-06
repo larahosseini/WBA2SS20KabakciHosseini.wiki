@@ -17,7 +17,6 @@ Durch das Tracken der Standorte und der daraus erstellten Profile, ist eine vert
 
 # Wirtschaftliche und gesellschaftliche Relevanz
 
-Die Wirtschaftliche Relevanz ist, um auch auf die Aktuelle Lage einzugehen, durch den Virus Corona haben es sehr viele Gastronomen nach dem Ende des Kontaktverbotes Angst um ihre Existenz. 
+Als wirtschaftliche Relevanz dient, um auch auf die Aktuelle Lage einzugehen, die Angst vieler Gastronomen um ihre Existenz durch die Kontaktverbote während des Corona Virus.
 
-Die gesellschaftliche Relevanz ist, man geht doch gerne essen um sich schön zu machen und ein Abend damit zu verbringen, gemütlich und lecker essen zu gehen ohne danach sich mit dem Abwaschen zu beschäftigen und alles wieder aufzuräumen. 
-
+Die gesellschaftliche Relevanz liegt darin, dass viele Menschen gerne Essen gehen. Der Fokus liegt hierbei auf dem servierten Essen an sich und den zu vermeidenden Vorbereitungen sowie Abwasch. Ein weiterer Aspekt liegt in der sozialen Komponente. Besonders das Feiern von Ereignissen und der allgemeine Austausch von Informationen sowie die Pflege von Kontakten spielen im Rahmen des Essens eine besondere Rolle.
