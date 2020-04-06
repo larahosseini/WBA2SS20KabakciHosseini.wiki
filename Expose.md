@@ -3,8 +3,8 @@
 Schon lange ist es nicht mehr die Befriedigung des Hungerbedürfnisses allein, weswegen ein
 Konsument einen Gastronomiebetrieb aufsucht. 
 Jeder kennt das Problem, man möchte draußen essen gehen und durch die vielfältige Auswahl fällt es schwer eine Entscheidung zu treffen. 
-Des Weiteren stellt man sich die Fragen, was befindet sich in der Nähe, wie sind die Bewertungen, welche Küche möchte ich essen... und viele weitere Fragen. 
-Die meisten Menschen möchten neue Sachen ausprobieren und interessieren sich für andere verschiedene Esskulturen, die man vielleicht nicht ausprobiert, weil man garnicht weiß, dass dieses Restaurant neu ist oder eine gute Bewertung hat. 
+Des Weiteren stellt man sich die Fragen, was befindet sich in der Nähe? Wie sind die Bewertungen? Welche Küche möchte ich serviert bekommen? Zusätzlich entstehen viele weitere Fragen. 
+Die meisten Menschen möchten neue Gerichte oder Etablissements ausprobieren und interessieren sich für andere Esskulturen, welche man bisher noch nicht ausprobiert hat.
 
 # Zielsetzung 
 
