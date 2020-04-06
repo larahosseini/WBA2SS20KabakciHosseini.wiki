@@ -8,7 +8,7 @@ Die meisten Menschen möchten neue Sachen ausprobieren und interessieren sich f�
 
 # Zielsetzung 
 
-Wir möchte eine App entwickelt, wofür einige Zeit, (der Nutzer kann diese Zeit selber festlegen) durch Google Maps werden die Standorte getreckt, wo sich der Nutzer befindet. Anhand dieser Daten wird ein Profile erstellt. Dadurch wird ersichtlich welche Gewohnheiten des Nutzer hat und so werden dem Nutzer passende Restaurants vorgeschlagen. 
+Wir möchte eine App entwickelt, wofür einige Zeit, (der Nutzer kann diese Zeit selber festlegen) durch Google Maps werden die Standorte getreckt, wo sich der Nutzer befindet. Anhand dieser Daten wird ein Profile erstellt. Dadurch wird ersichtlich welche Gewohnheiten der Nutzer hat und so werden passende Restaurants vorgeschlagen. 
 
 # Verteilte Anwendung 
 
