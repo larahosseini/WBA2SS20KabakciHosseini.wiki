@@ -8,8 +8,9 @@ Ressource | Methode | Semantik
 
 
 
-HTTP Verben
-Code | Bedeutung|
+## HTTP Verben
+Code | Bedeutung
+--- | ---
 200 | OK
 201 | CREATED
 404 | NOT FOUND
