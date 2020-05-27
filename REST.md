@@ -8,3 +8,10 @@ Ressource | Methode | Semantik
 
 
 
+HTTP Verben
+-------
+200 | OK
+201 | CREATED
+404 | NOT FOUND
+500 | ERROR
+500 | ERROR
