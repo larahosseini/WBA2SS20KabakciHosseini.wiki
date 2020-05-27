@@ -7,7 +7,6 @@ Ressource | Methode | Semantik
 /api/restaurants?adress.street=.. | GET | Alle Restaurants auf dieser Straße werden ausgegeben
 /api/restaurants?adress.postal_code=30559 | GET | Alle Restaurants mit der PLZ werden ausgegeben
 /api/restaurants?adress.street=&adress.city= .. | GET | Alle Restaurants mit der Straße und der PLZ werden ausgegeben
-
 /api/restaurant/ID | GET | Filtert die gewünschten Restaurants nach ID
 /api/restaurants | POST | Erstellen eines neuen Restaurants
 /api/resutaurants/ID | PATCH | Restaurant updaten
