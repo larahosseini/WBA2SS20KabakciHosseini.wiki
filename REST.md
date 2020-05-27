@@ -15,4 +15,3 @@ Code | Bedeutung
 201 | CREATED
 404 | NOT FOUND
 500 | ERROR
-500 | ERROR
