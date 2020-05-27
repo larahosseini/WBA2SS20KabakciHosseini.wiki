@@ -5,3 +5,12 @@ Ressource | Methode | Semantik
 /api/restaurants | POST | Erstellen eines neuen Restaurants
 /api/resutaurants/ID | PATCH | Restaurant updaten
 /api/restaurants/ID | DELETE | Löscht Restaurant
+
+
+
+HTTP Verben
+---|---|
+200 | OK
+201 | CREATED
+404 | NOT FOUND
+500 | ERROR
