@@ -25,9 +25,10 @@ Ressource | Methode | Semantik
 /api/users/ID/locations?lat=..&lon=... | GET | Gibt durch Koordinaten alle Restaurants in der Nähe der PLZ aus, obersten Ergebnisse sind zutreffender als die untersten
 /api/users | POST | Erstellen eines neuen Users, Benutzername darf nicht zweimal existieren
 /api/users/ID | DELETE | Lösche User nach ID
-/api/users/ID | PATCH | User updaten 
+/api/users/ID/username | PUT |Benutzernamen updaten
 /api/events?name=.. | GET | Listet alle Events mit dem Namen auf
 /api/events/ID | GET | Gibt ein spezielles Event mit der ID zurück
+
 
 
 
