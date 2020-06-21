@@ -26,6 +26,7 @@ Ressource | Methode | Semantik
 /api/users | POST | Erstellen eines neuen Users, Benutzername darf nicht zweimal existieren
 /api/users/ID | DELETE | Lösche User nach ID
 /api/users/ID | PATCH | User updaten 
+/api/events?name=.. | GET | Listet alle Events mit dem Namen auf
 
 
 
