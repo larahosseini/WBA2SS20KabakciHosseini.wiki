@@ -5,7 +5,7 @@ Ressource | Methode | Semantik
 /api/restaurants?kitchen_styles.style=italienisch | GET | Alle Restaurants mit der Italienischen Küche werden ausgegeben
 /api/restaurants?adress.city=hannover | GET | Alle Restaurants am Standort Hannover werden ausgegeben
 /api/restaurants?adress.street=.. | GET | Alle Restaurants auf dieser Straße werden ausgegeben
-/api/restaurants?adress.postal_code=30559 | GET | Alle Restaurants mit der PLZ werden ausgegeben
+/api/restaurants?adress.zipcode=30559 | GET | Alle Restaurants mit der PLZ werden ausgegeben
 /api/restaurants?adress.street=&adress.city= .. | GET | Alle Restaurants mit der Straße und der PLZ werden ausgegeben
 /api/restaurants?name=&city= .. | GET | Alle Restaurants mit dem Namen in der Stadt werden ausgegeben
 /api/restaurants?kitchen_styles=&city=.. | GET | Alle Restaurants in der Stadt mit dem Küchenstil werden ausgegeben
@@ -22,7 +22,7 @@ Ressource | Methode | Semantik
 /api/users | POST | Erstellen eines neuen Users, Benutzername darf nicht zweimal existieren
 /api/users/ID | DELETE | Lösche User nach ID
 /api/users/ID | PATCH | User updaten 
- 
+
 
 
 
