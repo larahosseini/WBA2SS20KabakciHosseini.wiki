@@ -13,6 +13,8 @@ Ressource | Methode | Semantik
 /api/restaurants?adress.postal_code=&kitchen_styles=.. | GET | Alle Restaurants in dieser PLZ mit dem Küchenstil werden ausgegeben
 /api/restaurant/ID | GET | Filtert die gewünschten Restaurants nach ID
 /api/restaurants | POST | Erstellen eines neuen Restaurants
+/api/restaurants/ID/name | PUT | Restaurant Namen updaten
+/api/restaurants/ID/kitchen | PUT | Küche eines Restaurants updaten
 /api/restaurants/ID | DELETE | Löscht Restaurant
 /api/users | GET | Liste aller User 
 /api/users/ID | GET | Filtert die Users nach ID
