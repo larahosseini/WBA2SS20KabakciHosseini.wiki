@@ -26,6 +26,7 @@ Ressource | Methode | Semantik
 /api/users | POST | Erstellen eines neuen Users, Benutzername darf nicht zweimal existieren
 /api/users/ID | DELETE | Lösche User nach ID
 /api/users/ID/username | PUT |Benutzernamen updaten
+/api/users/userID/visitations/restaurantID | POST | Restaurant als besucht markieren
 /api/events?name=.. | GET | Listet alle Events mit dem Namen auf
 /api/events/ID | GET | Gibt ein spezielles Event mit der ID zurück
 
