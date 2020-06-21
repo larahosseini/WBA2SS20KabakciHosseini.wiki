@@ -15,6 +15,7 @@ Ressource | Methode | Semantik
 /api/restaurants | POST | Erstellen eines neuen Restaurants
 /api/restaurants/ID/name | PUT | Restaurant Namen updaten
 /api/restaurants/ID/kitchen | PUT | Küche eines Restaurants updaten
+/api/restaurants/ID/address | PUT | Adresse eines Restaurants updaten
 /api/restaurants/ID | DELETE | Löscht Restaurant
 /api/users | GET | Liste aller User 
 /api/users/ID | GET | Filtert die Users nach ID
