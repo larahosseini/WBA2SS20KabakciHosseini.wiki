@@ -27,7 +27,7 @@ Ressource | Methode | Semantik
 /api/users/ID | DELETE | Lösche User nach ID
 /api/users/ID | PATCH | User updaten 
 /api/events?name=.. | GET | Listet alle Events mit dem Namen auf
-
+/api/events/ID | GET | Gibt ein spezielles Event mit der ID zurück
 
 
 
