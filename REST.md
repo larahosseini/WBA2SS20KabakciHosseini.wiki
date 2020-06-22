@@ -22,7 +22,7 @@ Ressource | Methode | Semantik
 /api/users | GET | Liste aller User 
 /api/users/ID | GET | Filtert die Users nach ID
 /api/users?username=... | GET | Suche User nach Namen
-/api/users/ID/locations?lat=..&lon=... | GET | Gibt durch Koordinaten alle Restaurants in der Nähe der PLZ aus, obersten Ergebnisse sind zutreffender als die untersten
+/api/users/ID/locations?lat=..&lon=... | GET | liefert zwei Listen zurück, eine Liste mit Restaurants die in der Nähe sind (Koordinaten) & eine die in der Nähe sind und nach den Favoriten des Benutzers gefiltert werden
 /api/users | POST | Erstellen eines neuen Users, Benutzername darf nicht zweimal existieren
 /api/users/ID | DELETE | Lösche User nach ID
 /api/users/ID/username | PUT |Benutzernamen updaten
