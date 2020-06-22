@@ -28,6 +28,7 @@ Ressource | Methode | Semantik
 /api/users/ID/username | PUT |Benutzernamen updaten
 /api/users/userID/visitations/restaurantID | POST | Restaurant als besucht markieren
 /api/users/userID/bookmarks/restaurantID| POST | Restaurant als gebookmarked markieren
+/api/users/userID/bookmarks/restaurantID| DELETE | Restaurant löschen aus dem bookmarks
 /api/events?name=.. | GET | Listet alle Events mit dem Namen auf
 /api/events/ID | GET | Gibt ein spezielles Event mit der ID zurück
 
